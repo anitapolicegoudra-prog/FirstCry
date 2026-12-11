@@ -1,0 +1,4 @@
+com\firstcry\gateway\ApiGatewayApplication.class
+com\firstcry\gateway\controller\AdminOverviewController.class
+com\firstcry\gateway\config\CorsConfig.class
+com\firstcry\gateway\controller\GatewayProxyController.class
